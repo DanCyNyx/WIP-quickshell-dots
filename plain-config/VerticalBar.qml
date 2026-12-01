@@ -18,7 +18,7 @@ Scope {
             property real buttonWidth: vertPanel.width - 4
             property bool buttonClicked: false
             screen: modelData
-            WlrLayershell.layer: MainConfig.barInfo.layer
+            WlrLayershell.layer: MainConfig.shellInfo.layer
             WlrLayershell.namespace: "quickshell: VerticalBar"
             exclusionMode: ExclusionMode.Auto
             // implicitHeight: 30

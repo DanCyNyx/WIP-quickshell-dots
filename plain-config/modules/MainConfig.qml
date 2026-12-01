@@ -28,7 +28,7 @@ Singleton {
     property QtObject text
     property QtObject opacity
     property QtObject audio
-    property QtObject barInfo
+    property QtObject shellInfo
     property QtObject battery
     property QtObject shell
     
@@ -36,8 +36,9 @@ Singleton {
     ///////////////////////////////
     // Quickshell Widget windows //
     ///////////////////////////////
-    barInfo: QtObject {
+    shellInfo: QtObject {
         property var layer: WlrLayer.Top
+        property var wallLayer: WlrLayer.Background
     }
     ///////////
     // Shell //
@@ -45,6 +46,9 @@ Singleton {
     shell: QtObject{
         property bool vertBarActive: true
         property bool horiBarActive: true
+        property bool imgWallActive: false
+        property bool vidWallActive: false
+        property bool wallActive: true
     }
     /////////////
     // Battery //
@@ -85,6 +89,7 @@ Singleton {
     ///////////
     audio: QtObject {
         property bool protectionEnabled: false
+        property bool playWallAudio: false
         property real maxAllowedIncrease: 30
         property real maxAllowed: 100
         property string folder: config.audio.folder
